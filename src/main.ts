@@ -1,19 +1,33 @@
-import type { test } from "./our-types.js";
-import type { usertype } from "./our-types.js";
+const myArray:number[] = [1, 2, 3, 4, 5];
+const nameArray:string[] = ['Alice', 'Bob', 'Charlie'];
 
+const tempArray:(string|number|boolean)[] = ["vishwa","ekdvs",123,true];
 
+// Tuple
+const person: [string, number, boolean] = ['Alice', 30, true];
 
-let fname : string = 'Vishwa';
-let lname : string = "Sampath";
-let fullname : string = `My full name is: ${fname} ${lname}`;
-console.log(fullname);
+type personObj={
+    name:string,
+    age?:number, //using? to make age optional
+    isAdmin:boolean
+}
 
-let userRole :usertype;
-userRole = 'admin';
+interface personInterface{
+    name:string,
+    age?:number,
+    isAdmin:boolean
+}
 
-let message : string = (userRole === 'admin') ? 'Welcome, Admin User!' : 'Welcome, Regular User!';
-console.log(message);
+const muObj:personObj={
+    name:"ekdvs",
+    age:22,
+    isAdmin:true
+};
 
-let sampleVar : test;
-sampleVar = true;
-console.log(`sampleVar as string: ${sampleVar}`);
+const muInterface:personInterface={
+    name:"vishwa",
+    isAdmin:false
+};
+
+console.log(muObj);
+console.log(muInterface);
