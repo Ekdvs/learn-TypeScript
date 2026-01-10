@@ -1,6 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-console.log("Hello, TypeScript!");
-const greeting = "Welcome to learning TypeScript.";
-console.log(greeting);
+let fname = 'Vishwa';
+let lname = "Sampath";
+let fullname = `My full name is: ${fname} ${lname}`;
+console.log(fullname);
 //# sourceMappingURL=main.js.map
