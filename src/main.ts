@@ -20,7 +20,7 @@ interface personInterface{
 
 const muObj:personObj={
     name:"ekdvs",
-    age:22,
+    age:24,
     isAdmin:true
 };
 
